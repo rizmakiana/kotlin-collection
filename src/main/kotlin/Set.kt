@@ -18,7 +18,7 @@ fun main(){
     iterate(shapes)
 }
 
-fun iterate(set: Set<Any>){
+fun <E> iterate(set: Set<E>){
     for (i in set){
         print("$i ")
     }

@@ -39,7 +39,7 @@ fun main(){
 
 }
 
-fun iterate(list: List<Any>){
+fun <T> iterate(list: List<T>){
     for (i in list){
         print("$i ")
     }
